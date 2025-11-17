@@ -33,6 +33,8 @@ arm64/gradle/rungradle.bat
 
 本项目使用 Git 进行版本管理。已配置 `.gitignore` 排除构建产物和临时文件。
 
+**重要说明**：由于 `.so` 库文件过大（libUnreal.so 约 250MB），已从版本控制中排除。首次构建前，请确保从虚幻引擎重新打包以生成这些文件。
+
 ## 技术栈
 
 - 虚幻引擎 (Unreal Engine)
