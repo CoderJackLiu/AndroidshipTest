@@ -181,7 +181,7 @@ import com.google.android.gms.common.GooglePlayServicesUtil;
 import com.google.android.gms.common.ConnectionResult;
 import com.google.android.gms.games.Games;
 
-import com.google.vr.sdk.samples.permission.PermissionHelper;
+// import com.google.vr.sdk.samples.permission.PermissionHelper;
 
 import java.nio.charset.StandardCharsets;
 import java.net.URL;
@@ -4010,12 +4010,12 @@ public class GameActivity extends NativeActivity implements SurfaceHolder.Callba
 			deviceVibrator = (Vibrator) getSystemService(Context.VIBRATOR_SERVICE);
 		}
 
-		if (!isStandalone && PermissionHelper.checkPermission("android.permission.CHANGE_WIFI_MULTICAST_STATE"))
-		{
-			WifiManager wifiManager = (WifiManager)getSystemService(Context.WIFI_SERVICE);
-			MultiCastLock = wifiManager.createMulticastLock("UE");
-			MultiCastLock.setReferenceCounted(true);
-		}
+		// if (!isStandalone && PermissionHelper.checkPermission("android.permission.CHANGE_WIFI_MULTICAST_STATE"))
+		// {
+			// WifiManager wifiManager = (WifiManager)getSystemService(Context.WIFI_SERVICE);
+			// MultiCastLock = wifiManager.createMulticastLock("UE");
+			// MultiCastLock.setReferenceCounted(true);
+		// }
 
 		Log.debug("LIFECYCLE: GameActivity.onCreateBody(), activityContext = " + activityContext);
 				
@@ -4092,22 +4092,22 @@ public class GameActivity extends NativeActivity implements SurfaceHolder.Callba
 		}
 
 
-		// Check for target sdk.  If 23 or higher then warn that permission handling may mean features don't work if user denies them.
-		if (!isStandalone && ANDROID_BUILD_VERSION >= 23 && targetSdkVersion >= 23) //23 is the API level (Marshmallow) where runtime permission handling is available
-		{
-			Log.debug("Target SDK is " + targetSdkVersion + ".  This may cause issues if permissions are denied by the user." );	
-			if (!bIsShipping)
-			{
-				// For non-shipping builds we may need this permission because we write to the sdcard for logs
-				if (!PermissionHelper.checkPermission("android.permission.WRITE_EXTERNAL_STORAGE"))
-				{
-					Log.debug("android.permission.WRITE_EXTERNAL_STORAGE was not granted; this may cause issues with file access." );
-					// we do not do this currently since we must wait until it is granted before accessing files
-					// SplashActivity takes care of properly gating this in the cases it is needed
-					//PermissionHelper.acquirePermissions(new String[] {"android.permission.WRITE_EXTERNAL_STORAGE"}, this);
-				}
-			}
-		}
+		// // Check for target sdk.  If 23 or higher then warn that permission handling may mean features don't work if user denies them.
+		// if (!isStandalone && ANDROID_BUILD_VERSION >= 23 && targetSdkVersion >= 23) //23 is the API level (Marshmallow) where runtime permission handling is available
+		// {
+			// Log.debug("Target SDK is " + targetSdkVersion + ".  This may cause issues if permissions are denied by the user." );	
+			// if (!bIsShipping)
+			// {
+				// // For non-shipping builds we may need this permission because we write to the sdcard for logs
+				// if (!PermissionHelper.checkPermission("android.permission.WRITE_EXTERNAL_STORAGE"))
+				// {
+					// Log.debug("android.permission.WRITE_EXTERNAL_STORAGE was not granted; this may cause issues with file access." );
+					// // we do not do this currently since we must wait until it is granted before accessing files
+					// // SplashActivity takes care of properly gating this in the cases it is needed
+					// //PermissionHelper.acquirePermissions(new String[] {"android.permission.WRITE_EXTERNAL_STORAGE"}, this);
+				// }
+			// }
+		// }
 		
 		// Suppress java logs in Shipping builds
 		if (bIsShipping)
