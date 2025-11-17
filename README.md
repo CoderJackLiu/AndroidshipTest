@@ -35,6 +35,33 @@ arm64/gradle/rungradle.bat
 
 **重要说明**：由于 `.so` 库文件过大（libUnreal.so 约 250MB），已从版本控制中排除。首次构建前，请确保从虚幻引擎重新打包以生成这些文件。
 
+## 打包为 AAR 库
+
+如果需要将此项目打包为 AAR 库供其他项目使用：
+
+### 方式 1：自动化脚本（推荐）
+
+运行提供的 PowerShell 脚本：
+
+```bash
+powershell -ExecutionPolicy Bypass -File create_ue_aar.ps1
+```
+
+脚本会自动创建 `ue-library` 模块，然后：
+
+```bash
+cd arm64/gradle
+gradlew :ue-library:assembleRelease
+```
+
+输出：`arm64/gradle/ue-library/build/outputs/aar/ue-library-release.aar`
+
+### 方式 2：手动配置
+
+详细步骤请参考 `create_aar_module.md` 文档。
+
+**注意**：生成的 AAR 会包含大型 .so 文件，总大小约 250MB+
+
 ## 技术栈
 
 - 虚幻引擎 (Unreal Engine)
