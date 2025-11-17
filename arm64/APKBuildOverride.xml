@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- 移除 downloader_library 和 permission_library -->
+    <buildGradleAdditions>
+        <insert>
+            configurations.all {
+                exclude group: 'downloader_library'
+                exclude group: 'permission_library'
+            }
+        </insert>
+    </buildGradleAdditions>
+</root>

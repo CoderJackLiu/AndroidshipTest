@@ -1,0 +1,4 @@
+Plugins\Runtime\AndroidFileServer\Source\AndroidFileServer\AndroidFileServer_UPL.xml
+Plugins\Runtime\AndroidPermission\Source\AndroidPermission\AndroidPermission_APL.xml
+Source\Runtime\Core\Core_APL.xml
+Source\Runtime\Online\Voice\AndroidVoiceImpl_UPL.xml

@@ -1,0 +1,77 @@
+# 虚幻引擎 Android 项目 .gitignore
+
+# Gradle 构建文件
+.gradle/
+arm64/gradle/*/build/
+arm64/gradle/AFSProject/app/build/
+arm64/gradle/app/build/
+arm64/gradle/downloader_library/build/
+arm64/gradle/permission_library/build/
+**/build/
+**/outputs/
+**/intermediates/
+**/generated/
+**/tmp/
+
+# Gradle 本地配置
+arm64/gradle/*/local.properties
+arm64/gradle/AFSProject/local.properties
+arm64/gradle/local.properties
+local.properties
+
+# APK 文件
+*.apk
+*.ap_
+*.aab
+
+# DEX 文件
+*.dex
+
+# 编译输出
+*.class
+*.log
+*.bin
+
+# NDK 编译输出和大型 .so 库文件
+obj/
+.externalNativeBuild/
+*.so
+# 排除超大的 Native 库文件（GitHub 限制 100MB）
+**/jniLibs/**/*.so
+**/jni/**/*.so
+
+# Android Studio / IntelliJ IDEA
+.idea/
+*.iml
+*.ipr
+*.iws
+.DS_Store
+captures/
+.navigation/
+output.json
+
+# Signing files
+*.jks
+*.keystore
+
+# 临时文件
+*.swp
+*~
+*.tmp
+*.bak
+
+# Windows 特定
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# 虚幻引擎构建产物（保留必要的配置文件）
+# 这些是 UE 打包时生成的，可以根据需要调整
+# *.obb
+# *.pak
+
+# Gradle Wrapper（建议保留）
+# 如果不想提交 wrapper，取消下面的注释
+# !gradle-wrapper.jar
+# !gradle-wrapper.properties
+
