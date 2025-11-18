@@ -1,13 +1,13 @@
 <manifest xmlns:android="http://schemas.android.com/apk/res/android" xmlns:dist="http://schemas.android.com/apk/distribution" xmlns:tools="http://schemas.android.com/tools" android:installLocation="internalOnly" android:versionCode="1" android:versionName="1.0">
   <!-- Application Definition -->
   <application android:label="@string/app_name" android:icon="@drawable/icon" android:hardwareAccelerated="true" android:name="com.epicgames.unreal.GameApplication" android:requestLegacyExternalStorage="true" android:maxAspectRatio="2.40" android:hasCode="true">
-    <activity android:name="com.epicgames.unreal.SplashActivity" android:exported="true" android:label="@string/app_name" android:theme="@style/UnrealSplashTheme" android:launchMode="singleTask" android:resizeableActivity="false" android:screenOrientation="sensorLandscape" android:debuggable="true">
+    <activity android:name="com.epicgames.unreal.SplashActivity" android:exported="true" android:label="@string/app_name" android:theme="@style/UnrealSplashTheme" android:launchMode="standard" android:resizeableActivity="false" android:screenOrientation="sensorLandscape" android:debuggable="true">
       <intent-filter>
         <action android:name="android.intent.action.MAIN" />
         <category android:name="android.intent.category.LAUNCHER" />
       </intent-filter>
     </activity>
-    <activity android:name="com.epicgames.unreal.GameActivity" android:exported="true" android:label="@string/app_name" android:theme="@style/UnrealSplashTheme" android:configChanges="mcc|mnc|uiMode|density|screenSize|smallestScreenSize|screenLayout|orientation|keyboardHidden|keyboard|navigation|touchscreen|locale|fontScale|layoutDirection" android:resizeableActivity="false" android:launchMode="singleTask" android:screenOrientation="sensorLandscape" android:debuggable="true">
+    <activity android:name="com.epicgames.unreal.GameActivity" android:exported="true" android:label="@string/app_name" android:theme="@style/UnrealSplashTheme" android:configChanges="mcc|mnc|uiMode|density|screenSize|smallestScreenSize|screenLayout|orientation|keyboardHidden|keyboard|navigation|touchscreen|locale|fontScale|layoutDirection" android:resizeableActivity="false" android:launchMode="standard" android:screenOrientation="sensorLandscape" android:debuggable="true">
       <meta-data android:name="android.app.lib_name" android:value="Unreal" />
     </activity>
     <activity android:name=".DownloaderActivity" android:screenOrientation="sensorLandscape" android:configChanges="mcc|mnc|uiMode|density|screenSize|orientation|keyboardHidden|keyboard" android:theme="@style/UnrealSplashTheme" />

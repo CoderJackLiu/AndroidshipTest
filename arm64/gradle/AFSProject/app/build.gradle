@@ -7,7 +7,7 @@ android {
 	compileSdk COMPILE_SDK_VERSION.toInteger()
 	buildToolsVersion BUILD_TOOLS_VERSION
 	defaultConfig {
-		// // // // applicationId PACKAGE_NAME
+		// // // // // applicationId PACKAGE_NAME
 		minSdkVersion MIN_SDK_VERSION.toInteger()
 		targetSdkVersion TARGET_SDK_VERSION.toInteger()
 		versionCode STORE_VERSION.toInteger()
